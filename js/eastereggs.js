@@ -26,6 +26,7 @@ class EasterEggsManager {
       { label: 'The Maker\'s Sandbox', hint: '#experiments', action: () => this.scrollTo('experiments') },
       { label: 'Verified Certifications', hint: '#certs', action: () => this.scrollTo('certs') },
       { label: 'Developer Terminal CLI', hint: '#terminal', action: () => this.scrollTo('terminal') },
+      { label: 'Contact & Social Links', hint: '#contact', action: () => this.scrollTo('contact') },
       { label: 'Drink Coffee (+10 Energy)', hint: 'Action', action: () => this.triggerCoffee() },
       { label: 'Toggle Ambient Lo-Fi Beats', hint: 'Audio', action: () => window.soundEngine.toggleBgm() },
       { label: 'The Forbidden Project', hint: 'Secret', action: () => this.openForbiddenProject() }

@@ -147,6 +147,7 @@ Date:   Recent
 Email: rakeshkoppula2113p@gmail.com
 GitHub: github.com/rakesh774
 LinkedIn: linkedin.com/in/rakeshkoppula
+Instagram: instagram.com/rawkesh.exe (@rawkesh.exe)
 Location: Visakhapatnam, Andhra Pradesh, India
         `;
         break;

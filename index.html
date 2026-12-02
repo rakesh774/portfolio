@@ -4,1166 +4,856 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rakesh Koppula | Isometric Digital Workshop & Portfolio</title>
+  <title>Rakesh Koppula — Software Engineering, Business Automation &amp; Visual Production</title>
   <meta name="description"
-    content="Isometric 2D/3D animated portfolio of Rakesh Koppula — B.Tech AI & Data Science student, Android developer, and Hardware/IoT Maker." />
-  <meta name="keywords"
-    content="Rakesh Koppula, Portfolio, Isometric, AI, Data Science, Android Developer, Kotlin, ESP32, E-paper, DimpL, Maker, VIIT" />
+    content="Independent developer and visual producer building custom software, business automation (pharmacy & gym systems), WhatsApp support bots, mobile/web apps, and commercial photo/video production." />
   <meta name="author" content="Rakesh Koppula" />
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Rakesh Koppula | Isometric Digital Workshop" />
+  <meta property="og:title" content="Rakesh Koppula — Software, Automation &amp; Visual Production" />
   <meta property="og:description"
-    content="I learn by building. Explore my white isometric digital workshop featuring AI, Android apps, and ESP32 hardware." />
+    content="Custom applications, automated business systems, WhatsApp & customer support bots, and commercial photography, video editing & color grading." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rakesh.is-a.dev" />
+  <link rel="canonical" href="https://rakesh.is-a.dev" />
 
-  <!-- Google Fonts: DM Sans, Outfit, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,300..800;1,300..800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
     rel="stylesheet" />
 
-  <!-- Stylesheet -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body class="theme-white">
-  <!-- Scroll Progress Indicator -->
-  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
-
-  <!-- Sticky Top Navigation -->
-  <header class="top-nav" id="topNav">
-    <div class="nav-container">
-      <a href="#hero" class="nav-brand">
-        <div class="brand-avatar-box">
-          <span class="avatar-iso-text">&lt;DEX&gt;</span>
-          <span class="online-indicator"></span>
-        </div>
-        <div class="brand-text-wrap">
-          <span class="brand-name">Rakesh.dev</span>
-          <span class="brand-sub">AI &bull; Android &bull; Hardware Maker</span>
-        </div>
+<body>
+  <!-- ======================================================================= -->
+  <!-- NAVIGATION                                                              -->
+  <!-- ======================================================================= -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-name">Rakesh Koppula</span>
+        <span class="brand-tag">/ Studio</span>
       </a>
 
-      <!-- Desktop Nav Links (ScrollSpy) -->
-      <nav class="nav-links" id="navLinks">
-        <a href="#about" class="nav-link" data-section="about">About</a>
-        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
-        <a href="#android" class="nav-link" data-section="android">Android</a>
-        <a href="#ai-hub" class="nav-link" data-section="ai-hub">AI & Data</a>
-        <a href="#hardware" class="nav-link" data-section="hardware">Hardware</a>
-        <a href="#experiments" class="nav-link" data-section="experiments">Sandbox</a>
-        <a href="#certs" class="nav-link" data-section="certs">Certs</a>
-        <a href="#terminal" class="nav-link" data-section="terminal">Terminal</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#media" class="nav-link">Media &amp; YouTube</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#inquiry" class="nav-link">Contact</a>
       </nav>
 
-      <!-- Action Buttons -->
       <div class="nav-actions">
-        <!-- Sound FX Toggle -->
-        <button class="icon-btn" id="sfxToggleBtn" title="Toggle Sound Effects" aria-label="Toggle SFX">
-          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+        <a href="https://github.com/rakesh774" target="_blank" rel="noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+        <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20to%20start%20a%20project." target="_blank"
+          rel="noreferrer" class="btn btn-primary btn-sm">WhatsApp Me</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
           </svg>
-        </button>
-
-        <!-- Lo-Fi Beats Toggle -->
-        <button class="pill-btn music-btn" id="bgmToggleBtn" title="Play Relaxing Lo-Fi Beats">
-          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M9 18V5l12-2v13" />
-            <circle cx="6" cy="18" r="3" />
-            <circle cx="18" cy="16" r="3" />
-          </svg>
-          <span class="hide-mobile" id="bgmText">Lo-Fi</span>
-          <span class="live-dot" id="bgmPulse"></span>
-        </button>
-
-        <!-- Command Palette Trigger -->
-        <button class="pill-btn btn-dark" id="cmdPaletteBtn" title="Press Ctrl+K">
-          <span class="kbd-key">Ctrl+K</span>
-          <span class="hide-mobile">Menu</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- ========================================================================= -->
-  <!-- 1. HERO SECTION: ISOMETRIC WORKSHOP ISLAND -->
-  <!-- ========================================================================= -->
-  <section class="section hero-section" id="hero">
-    <!-- Isometric Ambient Grid Background -->
-    <div class="iso-grid-bg"></div>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#services" class="nav-link">Services</a>
+    <a href="#work" class="nav-link">Work</a>
+    <a href="#media" class="nav-link">Media &amp; YouTube</a>
+    <a href="#process" class="nav-link">Process</a>
+    <a href="#inquiry" class="nav-link">Start a Project</a>
+  </div>
 
-    <div class="hero-container">
-      <!-- Left: Hero Text Content -->
-      <div class="hero-content scroll-reveal">
-        <div class="status-badge">
-          <span class="badge-dot"></span>
-          <span>B.Tech AI & Data Science (3rd Year) &bull; VIIT Duvvada</span>
-        </div>
-
-        <h1 class="hero-title">
-          Hey, I'm <span class="gradient-text">Rakesh Koppula</span>
-        </h1>
-
-        <p class="hero-description">
-          A builder sitting at the intersection of <strong class="tag-data">Data & AI</strong>, <strong
-            class="tag-soft">Android Apps</strong>, and <strong class="tag-hard">Hardware & Electronics</strong>.
-        </p>
-
-        <div class="hero-quote-card">
-          <span class="quote-symbol">“</span>
-          <span>I learn by building. I like figuring out how things actually work under the hood.</span>
-        </div>
-
-        <div class="hero-btn-row">
-          <a href="#about" class="btn-primary">
-            <span>Explore Workshop</span>
-            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
-          </a>
-          <a href="#terminal" class="btn-secondary">
-            <span>Open Terminal CLI</span>
-          </a>
-        </div>
-
-        <!-- Floating Quick Badges -->
-        <div class="quick-skills-row">
-          <span class="iso-tag">Python</span>
-          <span class="iso-tag">C Language</span>
-          <span class="iso-tag">Kotlin / Android</span>
-          <span class="iso-tag">TFLite AI</span>
-          <span class="iso-tag">ESP32-C3</span>
-          <span class="iso-tag">200x200 E-Paper</span>
-        </div>
-      </div>
-
-      <!-- Right: Interactive 3D Isometric Workshop Room -->
-      <div class="hero-iso-island-wrap scroll-reveal" style="animation-delay: 0.15s;">
-        <div class="iso-island-card" id="isoIsland">
-          <!-- Floating Isometric Badges around the room -->
-          <div class="floating-iso-chip chip-1">
-            <svg class="chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect width="18" height="18" x="3" y="3" rx="2" />
-              <path d="M9 9h.01M15 9h.01M9 15h6" />
-            </svg>
-            <strong>Crop AI ~80%</strong>
-          </div>
-          <div class="floating-iso-chip chip-2">
-            <svg class="chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M9 18V5l12-2v13" />
-              <circle cx="6" cy="18" r="3" />
-              <circle cx="18" cy="16" r="3" />
-            </svg>
-            <strong>DimpL Audio</strong>
-          </div>
-          <div class="floating-iso-chip chip-3">
-            <svg class="chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="M12 2v6m0 8v6M4.93 4.93l4.24 4.24m5.66 5.66 4.24 4.24M2 12h6m8 0h6M4.93 19.07l4.24-4.24m5.66-5.66 4.24-4.24" />
-            </svg>
-            <strong>ESP32-C3 Online</strong>
-          </div>
-
-          <!-- Isometric Room Illustration Canvas / SVG -->
-          <div class="iso-room-art">
-            <!-- Isometric Desk Base Plane -->
-            <div class="iso-plane-surface">
-              <!-- Desk Mat -->
-              <div class="iso-desk-mat"></div>
-
-              <!-- Monitor with live animated chart -->
-              <div class="iso-item iso-monitor" title="Skills Monitor">
-                <div class="iso-screen-bezel">
-                  <div class="iso-screen-chart">
-                    <span class="bar-1"></span>
-                    <span class="bar-2"></span>
-                    <span class="bar-3"></span>
-                    <span class="bar-4"></span>
-                  </div>
-                  <div class="iso-screen-text">AI / KOTLIN</div>
-                  <div class="iso-screen-fps"><span class="fps-dot"></span>60 FPS</div>
-                </div>
-                <div class="iso-stand"></div>
-              </div>
-
-              <!-- Laptop -->
-              <div class="iso-item iso-laptop" title="Rakesh's Laptop">
-                <div class="iso-laptop-lid">
-                  <div class="iso-code-glow">&lt;RK/&gt;</div>
-                  <div class="iso-laptop-stream">
-                    <span class="stream-line"></span>
-                    <span class="stream-line"></span>
-                    <span class="stream-line"></span>
-                  </div>
-                </div>
-                <div class="iso-laptop-base"></div>
-              </div>
-
-              <!-- 2D Isometric Character (Rakesh) -->
-              <div class="iso-character" id="isoCharacter">
-                <!-- Speech Bubble -->
-                <div class="iso-speech-bubble" id="charBubble">
-                  <span id="charSpeechText">Welcome to my workshop. Scroll down to explore my builds.</span>
-                </div>
-                <!-- Avatar Graphic -->
-                <div class="iso-char-body">
-                  <div class="iso-char-headphones"></div>
-                  <div class="iso-char-head">
-                    <div class="iso-char-hair"></div>
-                    <div class="iso-char-face">
-                      <div class="iso-eye eye-l"></div>
-                      <div class="iso-eye eye-r"></div>
-                    </div>
-                  </div>
-                  <div class="iso-char-torso">
-                    <span class="hoodie-text">&lt;dev&gt;</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Smartphone running DimpL -->
-              <div class="iso-item iso-phone" title="Android DimpL Player">
-                <div class="iso-phone-screen">
-                  <div class="mini-eq">
-                    <span></span><span></span><span></span>
-                  </div>
-                  <div class="phone-screen-glow"></div>
-                </div>
-              </div>
-
-              <!-- ESP32 & E-Paper Device -->
-              <div class="iso-item iso-esp32" title="ESP32-C3 + E-Paper">
-                <div class="iso-epaper-screen">
-                  <span class="ep-mono">200x200</span>
-                </div>
-                <div class="iso-esp-chip">
-                  <span class="esp-led led-pwr" title="3.3V Power"></span>
-                  <span class="esp-led led-tx" title="UART TX/RX"></span>
-                  <span class="esp-led led-ble" title="BLE Ready"></span>
-                </div>
-                <div class="esp-radio-waves">
-                  <span class="radio-ring ring-1"></span>
-                  <span class="radio-ring ring-2"></span>
-                </div>
-              </div>
-
-              <!-- Coffee Mug (Easter egg) -->
-              <div class="iso-item iso-coffee" id="easterCoffee" title="Click for Coffee (+10 Energy)">
-                <div class="iso-steam">
-                  <span class="steam-wisp wisp-1"></span>
-                  <span class="steam-wisp wisp-2"></span>
-                  <span class="steam-wisp wisp-3"></span>
-                </div>
-                <div class="iso-cup-graphic">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zM6 1v3M10 1v3M14 1v3" />
-                  </svg>
-                </div>
-              </div>
-
-              <!-- Crawling Bug (Easter egg) -->
-              <div class="iso-item iso-bug" id="easterBug" title="Click to catch the bug">
-                <span id="deskBugGraphic" class="bug-vector-wrap">
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect width="8" height="14" x="8" y="6" rx="4" />
-                    <path d="m19 7-3 2M5 7l3 2M19 19l-3-2M5 19l3-2M20 13h-4M4 13h4M10 4l1 2M14 4l-1 2" />
-                  </svg>
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div class="iso-card-caption">
-            <span><strong>Interactive Workspace:</strong> Click objects on the desk or scroll to tour all
-              stations.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 2. ABOUT ME & THE 3 PILLARS -->
-  <!-- ========================================================================= -->
-  <section class="section about-section" id="about">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">01 // IDENTITY & STORY</span>
-        <h2 class="section-title">Who I Am & How I Build</h2>
-        <p class="section-subtitle">
-          Hands-on developer, curious experimenter, and 3rd-year student at VIIT Duvvada (JNTUK).
-        </p>
-      </div>
-
-      <div class="about-grid">
-        <!-- Card 1: Core Bio -->
-        <div class="iso-card scroll-reveal">
-          <div class="card-icon-box bg-coral">
-            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-              <circle cx="12" cy="7" r="4" />
-            </svg>
-          </div>
-          <h3 class="card-title">Rakesh Koppula</h3>
-          <p class="card-text">
-            I'm a B.Tech AI & Data Science student who likes turning ideas into working software and hardware
-            prototypes. I explore data, build Android applications, optimize UI rendering pipelines, and connect
-            software to microcontrollers.
-          </p>
-          <div class="identity-meta-grid">
-            <div class="meta-cell">
-              <span class="meta-label">Degree</span>
-              <span class="meta-val">B.Tech (2024–2029)</span>
-            </div>
-            <div class="meta-cell">
-              <span class="meta-label">Major</span>
-              <span class="meta-val">AI & Data Science</span>
-            </div>
-            <div class="meta-cell">
-              <span class="meta-label">Institute</span>
-              <span class="meta-val">VIIT Duvvada (JNTUK)</span>
-            </div>
-            <div class="meta-cell">
-              <span class="meta-label">Focus</span>
-              <span class="meta-val">Data + Mobile + IoT</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2: The 3 Pillars Architecture -->
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.1s;">
-          <div class="card-icon-box bg-cyan">
-            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path
-                d="m21.12 6.4-6.05-4.06a2 2 0 0 0-2.17-.05L2.95 8.41a2 2 0 0 0-.95 1.7v5.78a2 2 0 0 0 .96 1.71l9.95 6.12a2 2 0 0 0 2.17-.05l6.04-4.06a2 2 0 0 0 .88-1.66V8.06a2 2 0 0 0-.88-1.66Z" />
-              <path d="M10 22V12M2 9l10 6 10-6" />
-            </svg>
-          </div>
-          <h3 class="card-title">The 3 Technical Pillars</h3>
-          <p class="card-text">
-            My engineering identity sits at the convergence of three complementary domains:
-          </p>
-
-          <div class="pillars-container">
-            <div class="pillar-box pillar-data">
-              <div class="pillar-top-row">
-                <span class="pillar-badge">PILLAR 1</span>
-                <div class="pillar-anim-indicator ai-anim"><span class="data-pulse-dot"></span><span class="data-pulse-dot"></span></div>
-              </div>
-              <h4 class="pillar-name">DATA & AI</h4>
-              <p class="pillar-desc">Python &bull; SQL &bull; ML/DL &bull; MobileNetV2 &bull; TFLite inference</p>
-            </div>
-            <div class="pillar-box pillar-soft">
-              <div class="pillar-top-row">
-                <span class="pillar-badge">PILLAR 2</span>
-                <div class="pillar-anim-indicator soft-anim"><span class="mini-eq-bar b1"></span><span class="mini-eq-bar b2"></span><span class="mini-eq-bar b3"></span></div>
-              </div>
-              <h4 class="pillar-name">SOFTWARE</h4>
-              <p class="pillar-desc">Android Studio &bull; Kotlin &bull; Java &bull; Jetpack &bull; UI profiling</p>
-            </div>
-            <div class="pillar-box pillar-hard">
-              <div class="pillar-top-row">
-                <span class="pillar-badge">PILLAR 3</span>
-                <div class="pillar-anim-indicator hard-anim"><span class="hw-signal-wave"></span><span class="hw-blinker-dot"></span></div>
-              </div>
-              <h4 class="pillar-name">HARDWARE</h4>
-              <p class="pillar-desc">ESP32-C3 &bull; 1.54" E-Paper &bull; TTP223 Touch &bull; DIY A3 CNC Plotter</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Interactive Learning Timeline -->
-      <div class="iso-card timeline-card scroll-reveal">
-        <h3 class="card-title" style="margin-bottom: 1.5rem;">Personal Learning & Project Timeline</h3>
-        <div class="timeline-steps">
-          <div class="timeline-node">
-            <div class="node-year">2024</div>
-            <div class="node-marker"></div>
-            <h4 class="node-heading">Foundations</h4>
-            <p class="node-body">C language, memory pointers, Python fundamentals & algorithms.</p>
-          </div>
-          <div class="timeline-node">
-            <div class="node-year">2025</div>
-            <div class="node-marker"></div>
-            <h4 class="node-heading">Android & Databases</h4>
-            <p class="node-body">Android Studio, Kotlin, Firebase, SQLite/DBMS, and UI rendering.</p>
-          </div>
-          <div class="timeline-node">
-            <div class="node-year">2026</div>
-            <div class="node-marker"></div>
-            <h4 class="node-heading">AI & Crop Models</h4>
-            <p class="node-body">Deep Learning, Crop disease classification (~80% baseline) & Agri-Direct.</p>
-          </div>
-          <div class="timeline-node">
-            <div class="node-year">2026 (Now)</div>
-            <div class="node-marker active"></div>
-            <h4 class="node-heading">Full Integration</h4>
-            <p class="node-body">DimpL Android music app, ESP32 TemPad E-Paper & CNC Pen Plotter.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 3. SKILLS & PROFICIENCY MATRIX -->
-  <!-- ========================================================================= -->
-  <section class="section skills-section" id="skills">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">02 // TECH STACK</span>
-        <h2 class="section-title">Programming & Skills Matrix</h2>
-        <p class="section-subtitle">
-          Technologies I actively build with, benchmark, and understand from the ground up.
-        </p>
-      </div>
-
-      <div class="skills-grid">
-        <!-- Skill 1: Python -->
-        <div class="iso-card skill-card scroll-reveal">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-coral">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">Python</h4>
-              <span class="skill-level">Primary / Strongest</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 94%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>def forward(x): return w*x</code><span class="pulse-spark py-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>Functions & OOP</span>
-            <span>Data Analysis</span>
-            <span>Pandas</span>
-            <span>ML Experimentation</span>
-          </div>
-        </div>
-
-        <!-- Skill 2: C Language -->
-        <div class="iso-card skill-card scroll-reveal" style="animation-delay: 0.05s;">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-cyan">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M14.5 9.5a3.5 3.5 0 1 0 0 5" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">C Language</h4>
-              <span class="skill-level">Strong Foundation</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 90%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>uint8_t *ptr = 0x2000;</code><span class="pulse-spark c-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>Pointers & Memory</span>
-            <span>Data Structures</span>
-            <span>Low-Level Control</span>
-          </div>
-        </div>
-
-        <!-- Skill 3: Android / Kotlin -->
-        <div class="iso-card skill-card scroll-reveal" style="animation-delay: 0.1s;">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-purple">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
-                <path d="M12 18h.01" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">Android (Kotlin / Java)</h4>
-              <span class="skill-level">Core Engineering</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 88%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>LazyRow(frameTime = 16.6ms)</code><span class="pulse-spark kt-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>Android Studio</span>
-            <span>LazyRow Tuning</span>
-            <span>Memory Profiling</span>
-            <span>Audio Playback</span>
-          </div>
-        </div>
-
-        <!-- Skill 4: AI & ML -->
-        <div class="iso-card skill-card scroll-reveal" style="animation-delay: 0.15s;">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-emerald">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path
-                  d="M12 2a8 8 0 0 0-8 8c0 3.37 2.09 6.25 5 7.42V20a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2.58c2.91-1.17 5-4.05 5-7.42a8 8 0 0 0-8-8z" />
-                <path d="M9 10h.01M15 10h.01M9.5 15h5" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">AI & Machine Learning</h4>
-              <span class="skill-level">Active Explorer</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 85%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>MobileNetV2 loss: 0.184</code><span class="pulse-spark ai-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>Image Classification</span>
-            <span>TFLite</span>
-            <span>Model Optimization</span>
-            <span>SQL / DBMS</span>
-          </div>
-        </div>
-
-        <!-- Skill 5: Hardware & ESP32 -->
-        <div class="iso-card skill-card scroll-reveal" style="animation-delay: 0.2s;">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-coral">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect width="16" height="16" x="4" y="4" rx="2" />
-                <rect width="6" height="6" x="9" y="9" rx="1" />
-                <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">Hardware & Maker IoT</h4>
-              <span class="skill-level">Maker Lab</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 82%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>ESP32-C3 SPI @ 160MHz</code><span class="pulse-spark hw-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>ESP32-C3 Mini</span>
-            <span>1.54" E-Paper 200x200</span>
-            <span>TTP223 Touch</span>
-            <span>Arduino CNC</span>
-          </div>
-        </div>
-
-        <!-- Skill 6: Web & Tools -->
-        <div class="iso-card skill-card scroll-reveal" style="animation-delay: 0.25s;">
-          <div class="skill-header">
-            <div class="skill-vector-icon bg-cyan">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20" />
-              </svg>
-            </div>
-            <div>
-              <h4 class="skill-title">Web & DevOps</h4>
-              <span class="skill-level">Full Stack</span>
-            </div>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-prog" style="--width: 80%;"></div>
-          </div>
-          <div class="skill-mini-snippet"><code>git commit -m "build"</code><span class="pulse-spark web-spark"></span></div>
-          <div class="skill-tag-list">
-            <span>HTML5 / CSS3</span>
-            <span>JavaScript ES6+</span>
-            <span>Git / GitHub</span>
-            <span>REST APIs</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 4. ANDROID ENGINEERING & DIMPL SHOWCASE -->
-  <!-- ========================================================================= -->
-  <section class="section android-section" id="android">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">03 // MOBILE ENGINEERING</span>
-        <h2 class="section-title">Android Applications & DimpL</h2>
-        <p class="section-subtitle">
-          I don't just build UI screens — I profile frame drops, prevent main-thread blocking, and optimize memory.
-        </p>
-      </div>
-
-      <div class="android-layout">
-        <!-- Left: Interactive Isometric Phone Simulator -->
-        <div class="iso-phone-wrapper scroll-reveal">
-          <div class="iso-phone-device">
-            <div class="phone-notch"></div>
-            <div class="phone-screen-content">
-              <div class="dimpl-header">
-                <span>9:41</span>
-                <span class="dimpl-badge">DimpL v2.1</span>
-                <span>94%</span>
-              </div>
-
-              <div class="dimpl-artwork">
-                <div class="dimpl-vinyl-disc" id="dimplVinyl">
-                  <div class="vinyl-ring ring-outer"></div>
-                  <div class="vinyl-ring ring-mid"></div>
-                  <div class="vinyl-center-dot"></div>
-                </div>
-                <div class="live-visualizer">
-                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-                </div>
-                <div class="floating-music-notes">
-                  <span class="note-particle n-1">&#9835;</span>
-                  <span class="note-particle n-2">&#9834;</span>
-                  <span class="note-particle n-3">&#9836;</span>
-                </div>
-              </div>
-
-              <div class="dimpl-meta">
-                <h4 id="dimplTrackTitle">DimpL Audio Engine</h4>
-                <p id="dimplTrackArtist">SimpMusic Forked & Overhauled</p>
-              </div>
-
-              <div class="dimpl-seekbar">
-                <div class="seek-fill"></div>
-              </div>
-
-              <div class="dimpl-player-controls">
-                <button class="player-btn">|&lt;</button>
-                <button class="player-btn play-main" id="dimplPlayBtn">&gt;</button>
-                <button class="player-btn">&gt;|</button>
-              </div>
-
-              <button class="btn-blend" id="dimplFriendCode">
-                Generate Friend Blend Code
-              </button>
-            </div>
-          </div>
-          <div class="phone-floating-hud">
-            <span class="hud-pulse-ring"></span>
-            <div class="hud-text">
-              <strong>ExoPlayer Audio Engine</strong>
-              <small>Low-latency stream &bull; 0 Frame Drops</small>
-            </div>
-          </div>
-          <span class="phone-caption">Live DimpL Interactive Phone</span>
-        </div>
-
-        <!-- Right: Projects & Performance War Stories -->
-        <div class="android-projects-list">
-          <!-- Project 1: DimpL -->
-          <div class="iso-card scroll-reveal">
-            <div class="proj-header">
-              <div>
-                <h3 class="proj-title">DimpL (Android Music Player)</h3>
-                <span class="proj-sub">UI/UX Redesign & Performance Overhaul</span>
-              </div>
-              <span class="badge-status">Active Project</span>
-            </div>
-            <p class="proj-body">
-              Modified and refined from an existing SimpMusic codebase. Built with clean light theme aesthetics, rounded
-              corners, YouTube Music playback streams, customizable playlists, and a dynamic friend-blend taste matcher.
-            </p>
-            <div class="performance-pill-row">
-              <span class="perf-tag">LazyRow recomposition tuning</span>
-              <span class="perf-tag">Liquid-glass styling</span>
-              <span class="perf-tag">RAM profiling</span>
-            </div>
-          </div>
-
-          <!-- Project 2: HashMusic -->
-          <div class="iso-card scroll-reveal" style="animation-delay: 0.1s;">
-            <h3 class="proj-title">HashMusic</h3>
-            <p class="proj-body">
-              Free YouTube Music API-based music player concept with zero intrusive ads, no artificial usage limits, and
-              a lightweight background service engine.
-            </p>
-          </div>
-
-          <!-- Project 3: Dumpa & Utilities -->
-          <div class="iso-card scroll-reveal" style="animation-delay: 0.2s;">
-            <h3 class="proj-title">Dumpa, Dexpenses & Attendance App</h3>
-            <p class="proj-body">
-              <strong>Dumpa:</strong> Minimalist DM Sans personal chat concept with liquid-glass card styling.<br>
-              <strong>Attendance App & Dexpenses:</strong> Utility suite tailored for VIIT college students to calculate
-              attendance margins and track monthly budgets.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 5. AI & DATA SCIENCE HUB (CROP DOCTOR) -->
-  <!-- ========================================================================= -->
-  <section class="section ai-section" id="ai-hub">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">04 // ARTIFICIAL INTELLIGENCE</span>
-        <h2 class="section-title">AI, Machine Learning & Crop Doctor</h2>
-        <p class="section-subtitle">
-          Real-world applications of deep learning solving practical agricultural challenges.
-        </p>
-      </div>
-
-      <!-- Interactive Smart Crop Doctor Pipeline -->
-      <div class="iso-card crop-pipeline-card scroll-reveal">
-        <div class="pipeline-header">
+  <!-- ======================================================================= -->
+  <!-- HERO                                                                    -->
+  <!-- ======================================================================= -->
+  <main id="top">
+    <section class="section hero">
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
           <div>
-            <h3 class="card-title">Smart Crop Doctor — End-to-End Pipeline</h3>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.25rem;">
-              Interactive MobileNetV2 + TFLite inference simulation (~80% baseline accuracy).
+            <div class="hero-status">
+              <span class="status-dot"></span>
+              <span>Available for freelance software, automation &amp; media contracts</span>
+            </div>
+
+            <h1 class="hero-title">
+              Custom software, business automation, and visual production under one roof.
+            </h1>
+
+            <p class="hero-desc">
+              I'm Rakesh Koppula — a full-stack developer, automation engineer, and visual creator. I build
+              production applications, websites, automated pharmacy and gym management systems, WhatsApp customer
+              support bots, and commercial photo/video edits, while teaching simple technical solutions on YouTube.
+            </p>
+
+            <div class="hero-actions">
+              <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20to%20build%20a%20custom%20project."
+                target="_blank" rel="noreferrer" class="btn btn-primary btn-lg">Message on WhatsApp</a>
+              <a href="#work" class="btn btn-secondary btn-lg">View Selected Work</a>
+            </div>
+          </div>
+
+          <aside class="hero-portrait-card">
+            <img src="assets/profile.jpg" alt="Rakesh Koppula" class="hero-portrait-img" />
+            <div class="portrait-meta">
+              <div>
+                <strong>Rakesh Koppula</strong>
+                <span>Visakhapatnam, India &bull; Remote Worldwide</span>
+              </div>
+              <a href="mailto:rakeshkoppula2113p@gmail.com" class="btn btn-secondary btn-sm">Email</a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="capabilities-strip">
+          <div class="cap-item">
+            <span class="cap-num">01</span>
+            <strong>Apps &amp; Websites</strong>
+            <span>Web platforms &amp; native Android</span>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">02</span>
+            <strong>Business Automation</strong>
+            <span>Pharmacy, Gym &amp; custom ERPs</span>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">03</span>
+            <strong>Bots &amp; WhatsApp Tools</strong>
+            <span>24/7 support &amp; workflow bots</span>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">04</span>
+            <strong>Open Source &amp; AI</strong>
+            <span>GitHub tools, ML &amp; IoT</span>
+          </div>
+          <div class="cap-item">
+            <span class="cap-num">05</span>
+            <strong>Media &amp; YouTube</strong>
+            <span>Photo, video, grading &amp; tutorials</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SERVICES                                                                -->
+    <!-- ======================================================================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 / Services</span>
+            <h2 class="section-title">What I Build for Clients</h2>
+            <p class="section-lead">
+              Every engagement is scoped around clear operational outcomes — reducing manual work, launching reliable
+              software, or producing sharp visual media.
             </p>
           </div>
-          <span class="accuracy-badge">Model Status: ~80% Accuracy (Improving)</span>
         </div>
 
-        <!-- 4 Steps Pipeline -->
-        <div class="pipeline-flow">
-          <div class="pipeline-stream-track"><span class="stream-data-packet"></span></div>
-          <div class="pipe-node active" data-step="1">
-            <span class="pipe-num">1</span>
-            <strong>Image Capture</strong>
-            <small>RGB Camera / Upload</small>
-          </div>
-          <div class="pipe-arrow">&rarr;</div>
-          <div class="pipe-node active" data-step="2">
-            <span class="pipe-num">2</span>
-            <strong>Preprocessing</strong>
-            <small>224x224 Normalize</small>
-          </div>
-          <div class="pipe-arrow">&rarr;</div>
-          <div class="pipe-node active" data-step="3">
-            <span class="pipe-num">3</span>
-            <strong>TFLite CNN</strong>
-            <small>Quantized Weights</small>
-          </div>
-          <div class="pipe-arrow">&rarr;</div>
-          <div class="pipe-node active" data-step="4">
-            <span class="pipe-num">4</span>
-            <strong>Diagnosis</strong>
-            <small>Disease & Treatment</small>
-          </div>
-        </div>
-
-        <!-- Live Detector Sandbox -->
-        <div class="detector-sandbox">
-          <div class="sample-selection">
-            <label class="sample-label">Select Leaf Sample to Run Inference:</label>
-            <div class="sample-btns">
-              <button class="sample-pill active" onclick="window.simulatorsManager.runCropDetection('early_blight')">
-                Sample A: Potato Leaf (Early Blight)
-              </button>
-              <button class="sample-pill" onclick="window.simulatorsManager.runCropDetection('healthy')">
-                Sample B: Tomato Leaf (Healthy)
-              </button>
-              <button class="sample-pill" onclick="window.simulatorsManager.runCropDetection('late_blight')">
-                Sample C: Tomato Leaf (Late Blight)
-              </button>
-            </div>
-
-            <div class="confidence-meter-wrap">
-              <div class="meter-label">
-                <span>Inference Confidence</span>
-                <span id="cropStatusText">~81.6%</span>
-              </div>
-              <div class="meter-bar">
-                <div class="meter-fill" id="cropGaugeFill" style="width: 81.6%;"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="detector-result-box" id="cropOutputBox">
-            <div class="leaf-laser-scanner">
-              <div class="laser-beam"></div>
-              <span class="scan-grid-tag">[AI TFLITE INFERENCE ACTIVE]</span>
-            </div>
-            <div class="res-row"><strong>Target:</strong> Potato Leaf (Early Blight)</div>
-            <div class="res-row"><strong>Diagnosis:</strong> <span style="color:#d97706; font-weight:700;">Alternaria
-                solani Detected</span></div>
-            <div class="res-row"><strong>Recommendation:</strong> <span id="cropAdviceText">Apply Copper fungicide spray
-                and prune lower leaves to stop fungal spore spread.</span></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Agri-Direct & Data Analytics Cards -->
-      <div class="about-grid" style="margin-top: 1.5rem;">
-        <div class="iso-card scroll-reveal">
-          <div class="card-icon-box bg-emerald">
-            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-            </svg>
-          </div>
-          <h3 class="card-title">Farmer-Buyer Portal / Agri-Direct</h3>
-          <p class="card-text">
-            A platform designed to connect farmers directly with wholesale buyers, eliminating intermediaries,
-            establishing fair transparent crop pricing, and integrating logistics coordination.
-          </p>
-        </div>
-
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.1s;">
-          <div class="card-icon-box bg-purple">
-            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="18" x2="18" y1="20" y2="10" />
-              <line x1="12" x2="12" y1="20" y2="4" />
-              <line x1="6" x2="6" y1="20" y2="14" />
-            </svg>
-          </div>
-          <h3 class="card-title">Exploratory Data Analysis & SQL</h3>
-          <p class="card-text">
-            Handling dataset cleansing, feature engineering, statistical modeling, database design, and query
-            optimization for high-throughput relational DBMS structures.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 6. HARDWARE & MAKER BENCH (ESP32, E-PAPER, CNC) -->
-  <!-- ========================================================================= -->
-  <section class="section hardware-section" id="hardware">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">05 // MAKER & ELECTRONICS</span>
-        <h2 class="section-title">Hardware Lab & ESP32-C3 Builds</h2>
-        <p class="section-subtitle">
-          I build physical gadgets: from TVA TemPad-inspired E-Paper handhelds to low-cost CNC plotters.
-        </p>
-      </div>
-
-      <div class="hardware-grid">
-        <!-- 1. Interactive TemPad E-Paper Device -->
-        <div class="iso-card scroll-reveal">
-          <div class="hardware-card-head">
+        <div class="grid-3">
+          <article class="card">
             <div>
-              <h3 class="card-title">ESP32-C3 TemPad Handheld</h3>
-              <span class="proj-sub">1.54" 200x200 E-Paper Display + TTP223 Touch</span>
+              <span class="card-num">01 / AUTOMATION</span>
+              <h3 class="card-title">Custom Business Automation</h3>
+              <p class="card-desc">
+                End-to-end management software tailored to your business rules, replacing spreadsheets and manual
+                ledgers with reliable automation.
+              </p>
             </div>
-            <span class="badge-status">Hardware Rig</span>
-          </div>
+            <ul class="spec-list">
+              <li>Automated Pharmacy Management &amp; GST billing</li>
+              <li>Automated Gym Membership &amp; renewal systems</li>
+              <li>Inventory, expiry alerts &amp; staff role dashboards</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20Custom%20Business%20Automation%20System."
+              target="_blank" rel="noreferrer" class="card-action-link">I want Business Automation &rarr;</a>
+          </article>
 
-          <!-- Interactive E-Paper Screen Simulation -->
-          <div class="tempad-white-frame">
-            <div class="tempad-screen" id="tempadScreen">
-              <!-- Rendered by simulators.js -->
-            </div>
-            <div class="tempad-touch-keys">
-              <button class="touch-key" onclick="window.simulatorsManager.prevEPaperPage()">&lt; PREV</button>
-              <button class="touch-key" onclick="window.simulatorsManager.renderEPaper()">[REFRESH]</button>
-              <button class="touch-key" onclick="window.simulatorsManager.nextEPaperPage()">NEXT &gt;</button>
-            </div>
-          </div>
-          <p style="font-size:0.78rem; color:var(--text-muted); text-align:center; margin-top:0.5rem;">
-            Click touch keys to test capacitive page cycling and e-paper refresh.
-          </p>
-        </div>
-
-        <!-- 2. Interactive CNC Pen Plotter -->
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.1s;">
-          <div class="hardware-card-head">
+          <article class="card">
             <div>
-              <h3 class="card-title">DIY A3 CNC / Pen Plotter</h3>
-              <span class="proj-sub">Arduino UNO + CNC Shield V3 + A4988 + NEMA17</span>
+              <span class="card-num">02 / ENGINEERING</span>
+              <h3 class="card-title">Websites, Web Apps &amp; Mobile</h3>
+              <p class="card-desc">
+                Fast, responsive websites, full-stack web applications, and native Android apps engineered with clean
+                architecture and smooth UI performance.
+              </p>
             </div>
-            <span class="perf-tag">Low-Budget Build</span>
-          </div>
+            <ul class="spec-list">
+              <li>Company websites &amp; client portals</li>
+              <li>Native Android apps (Kotlin / Jetpack Compose)</li>
+              <li>REST APIs, databases &amp; cloud deployment</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20Website%20or%20Mobile%20App."
+              target="_blank" rel="noreferrer" class="card-action-link">I want a Website / App &rarr;</a>
+          </article>
 
-          <div class="cnc-canvas-wrap">
-            <canvas id="cncCanvas" class="cnc-white-canvas"></canvas>
-            <div class="cnc-gantry-carriage" id="cncCarriage">
-              <span class="pen-laser-dot"></span>
+          <article class="card">
+            <div>
+              <span class="card-num">03 / MESSAGING</span>
+              <h3 class="card-title">WhatsApp Tools &amp; Support Bots</h3>
+              <p class="card-desc">
+                Automated messaging systems and custom customer support bots that handle inquiries, bookings, and
+                follow-ups around the clock.
+              </p>
             </div>
-            <div class="cnc-telemetry-hud">
-              <span class="cnc-pulse-led"></span>
-              <span id="cncCoords">GRBL v1.1f &bull; X: 000.0mm &bull; Y: 000.0mm &bull; STATUS: READY</span>
+            <ul class="spec-list">
+              <li>24/7 WhatsApp &amp; web customer support bots</li>
+              <li>Automated fee reminders, orders &amp; alerts</li>
+              <li>CRM, Google Sheets &amp; webhook integrations</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20WhatsApp%20Tool%20or%20Customer%20Support%20Bot."
+              target="_blank" rel="noreferrer" class="card-action-link">I want a Support Bot &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">04 / APPLIED AI &amp; OPEN SOURCE</span>
+              <h3 class="card-title">AI Models, Utilities &amp; IoT</h3>
+              <p class="card-desc">
+                Practical machine learning integrations, open-source developer tools, and custom hardware-software
+                prototypes.
+              </p>
             </div>
-          </div>
+            <ul class="spec-list">
+              <li>On-device ML / TFLite classification pipelines</li>
+              <li>Open-source tools &amp; public repositories</li>
+              <li>ESP32 microcontrollers &amp; embedded systems</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20an%20AI%2C%20Open%20Source%20or%20IoT%20Solution."
+              target="_blank" rel="noreferrer" class="card-action-link">I want AI / IoT Build &rarr;</a>
+          </article>
 
-          <div class="cnc-actions">
-            <button class="btn-sm" onclick="window.simulatorsManager.plotShape('spiral')">Plot Spiral</button>
-            <button class="btn-sm btn-secondary" onclick="window.simulatorsManager.plotShape('circuit')">Plot Circuit
-              Trace</button>
-          </div>
-
-          <p class="proj-body" style="margin-top:0.75rem; font-size:0.82rem;">
-            Built with budget-conscious engineering: avoiding expensive ball screws by leveraging GT2 timing belts,
-            micro 9g pen-lift servos, and custom 3D printed brackets.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 7. THE MAKER'S SANDBOX / EXPERIMENTS -->
-  <!-- ========================================================================= -->
-  <section class="section sandbox-section" id="experiments">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">06 // EXPERIMENTS</span>
-        <h2 class="section-title">The Maker's Sandbox</h2>
-        <p class="section-subtitle">
-          Real engineering isn't perfect on day one. Here are prototypes, stress tests, and debugging stories.
-        </p>
-      </div>
-
-      <div class="sandbox-grid">
-        <div class="iso-card scroll-reveal">
-          <span class="sandbox-badge badge-red">Profiling Story</span>
-          <h4 class="sandbox-title">Android LazyRow Frame Drops</h4>
-          <p class="sandbox-text">
-            Diagnosed excessive recomposition in Jetpack Compose horizontal lists. Fixed by stabilizing keys, extracting
-            heavy lambda instantiation, and hoisting item state.
-          </p>
-        </div>
-
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.05s;">
-          <span class="sandbox-badge badge-orange">Hardware Hack</span>
-          <h4 class="sandbox-title">E-Paper Partial Refresh Waveforms</h4>
-          <p class="sandbox-text">
-            Crafted custom Look-Up Tables (LUTs) for the 200x200 monochrome display to prevent ghosting during rapid
-            40ms button interrupts.
-          </p>
-        </div>
-
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.1s;">
-          <span class="sandbox-badge badge-emerald">AI Optimization</span>
-          <h4 class="sandbox-title">TFLite 8-bit Quantization</h4>
-          <p class="sandbox-text">
-            Converted 32-bit floating point CNN weights to int8, slashing mobile app package size by 75% while keeping
-            disease accuracy within 1.2% of baseline.
-          </p>
-        </div>
-
-        <div class="iso-card scroll-reveal" style="animation-delay: 0.15s;">
-          <span class="sandbox-badge badge-purple">Mechanical</span>
-          <h4 class="sandbox-title">CNC Pen Damping Spring</h4>
-          <p class="sandbox-text">
-            Fabricated a spring-loaded pen carriage to ensure uniform ink distribution across textured drawing paper at
-            speeds up to 1200 mm/min.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 8. CERTIFICATIONS & CREDENTIALS -->
-  <!-- ========================================================================= -->
-  <section class="section certs-section" id="certs">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">07 // CREDENTIALS</span>
-        <h2 class="section-title">Verified Certifications</h2>
-        <p class="section-subtitle">
-          Industry credentials and completed specialized tracks.
-        </p>
-      </div>
-
-      <div class="certs-grid">
-        <div class="iso-card cert-card scroll-reveal">
-          <div class="cert-icon-wrap bg-coral">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-              <path d="M6 12v5c3 3 9 3 12 0v-5" />
-            </svg>
-          </div>
-          <h4 class="cert-name">AICTE AI & Machine Learning</h4>
-          <p class="cert-desc">Neural network architectures, data preprocessing, model validation & AI algorithms.</p>
-          <span class="verified-tag">[VERIFIED CREDENTIAL]</span>
-        </div>
-
-        <div class="iso-card cert-card scroll-reveal" style="animation-delay: 0.05s;">
-          <div class="cert-icon-wrap bg-emerald">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
-              <path d="M12 18h.01" />
-            </svg>
-          </div>
-          <h4 class="cert-name">Google Android Developer Track</h4>
-          <p class="cert-desc">Modern Android architecture, Kotlin coroutines, Jetpack components, and material design.
-          </p>
-          <span class="verified-tag">[VERIFIED CREDENTIAL]</span>
-        </div>
-
-        <div class="iso-card cert-card scroll-reveal" style="animation-delay: 0.1s;">
-          <div class="cert-icon-wrap bg-cyan">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
-            </svg>
-          </div>
-          <h4 class="cert-name">Cisco Python Essentials</h4>
-          <p class="cert-desc">Core Python syntax, object-oriented design, algorithms, and computational thinking.</p>
-          <span class="verified-tag">[VERIFIED CREDENTIAL]</span>
-        </div>
-
-        <div class="iso-card cert-card scroll-reveal" style="animation-delay: 0.15s;">
-          <div class="cert-icon-wrap bg-purple">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10" />
-              <path d="M14.5 9.5a3.5 3.5 0 1 0 0 5" />
-            </svg>
-          </div>
-          <h4 class="cert-name">Cisco C Essentials</h4>
-          <p class="cert-desc">Systems programming, memory management, pointers, and performance execution.</p>
-          <span class="verified-tag">[VERIFIED CREDENTIAL]</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================= -->
-  <!-- 9. INTERACTIVE GIT TERMINAL & CONTACT -->
-  <!-- ========================================================================= -->
-  <section class="section terminal-section" id="terminal">
-    <div class="container">
-      <div class="section-header scroll-reveal">
-        <span class="section-kicker">08 // CLI & CONTACT</span>
-        <h2 class="section-title">Developer Console & Contact</h2>
-        <p class="section-subtitle">
-          Try typing commands into the live workshop terminal or get in touch.
-        </p>
-      </div>
-
-      <div class="terminal-layout">
-        <!-- Interactive Terminal Box -->
-        <div class="iso-card terminal-card scroll-reveal">
-          <div class="terminal-topbar">
-            <div class="term-dots">
-              <span class="dot d-r"></span>
-              <span class="dot d-y"></span>
-              <span class="dot d-g"></span>
+          <article class="card">
+            <div>
+              <span class="card-num">05 / VISUAL PRODUCTION</span>
+              <h3 class="card-title">Photography, Video &amp; Editing</h3>
+              <p class="card-desc">
+                Commercial photography, videography, photo retouching, and structured video editing for brands,
+                creators, and product launches.
+              </p>
             </div>
-            <span class="term-title">rakesh-workshop-terminal v2.5</span>
-            <span>UTF-8</span>
+            <ul class="spec-list">
+              <li>Product, portrait &amp; commercial photography</li>
+              <li>Short-form reels &amp; long-form YouTube edits</li>
+              <li>Audio cleanup, pacing &amp; motion graphics</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20Photography%2C%20Videography%20or%20Video%20Editing."
+              target="_blank" rel="noreferrer" class="card-action-link">I want Photo / Video Edit &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">06 / COLOR &amp; EDUCATION</span>
+              <h3 class="card-title">Color Grading &amp; YouTube Tutorials</h3>
+              <p class="card-desc">
+                Consistent cinematic color grading for LOG/RAW footage, plus straightforward YouTube tutorials
+                focused on simple solutions for everyday tech problems.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li>LOG-to-Rec.709 &amp; custom look development</li>
+              <li>Shot-matching &amp; commercial color finishing</li>
+              <li>Step-by-step YouTube technical walkthroughs</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20Color%20Grading%20or%20a%20Custom%20Tutorial."
+              target="_blank" rel="noreferrer" class="card-action-link">I want Color Grading &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SELECTED WORK                                                           -->
+    <!-- ======================================================================= -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 / Selected Work</span>
+            <h2 class="section-title">Systems &amp; Products Shipped</h2>
+            <p class="section-lead">
+              A selection of client automation systems, mobile applications, messaging bots, and open-source builds.
+            </p>
           </div>
 
-          <div class="terminal-screen" id="termHistory">
-            <div>[INIT] Workshop Developer Console Online.</div>
-            <div>[STATUS] 07 Repositories Loaded // 13 Experiments // Debugging in progress.</div>
-            <div>Type '<span style="color:#e76f51; font-weight:700;">help</span>' to inspect commands (e.g., 'git
-              status', 'sudo make portfolio', 'projects', 'dimpl', 'esp32', 'contact').</div>
-            <div>--------------------------------------------------</div>
-          </div>
-
-          <div class="terminal-input-bar">
-            <span class="term-prompt">rakesh@workshop:~$</span>
-            <input type="text" id="cliTerminalInput" class="term-cli-input"
-              placeholder="Type command here and press Enter..." autocomplete="off" />
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="automation">Automation</button>
+            <button class="filter-btn" data-filter="apps">Apps &amp; Web</button>
+            <button class="filter-btn" data-filter="bots">Bots &amp; AI</button>
+            <button class="filter-btn" data-filter="opensource">Open Source</button>
           </div>
         </div>
 
-        <!-- Contact & Direct Links Card -->
-        <div class="iso-card contact-card scroll-reveal" style="animation-delay: 0.1s;">
-          <h3 class="card-title">Let's Build Something Together</h3>
-          <p class="card-text">
-            I'm always open to discussing data science, Android development opportunities, hardware collaborations, or
-            ambitious side projects.
-          </p>
-
-          <div class="contact-links-list">
-            <a href="mailto:rakeshkoppula2113p@gmail.com" class="contact-row">
-              <div class="contact-vector-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
+        <div class="grid-3" id="projectsGrid">
+          <article class="card project-card" data-category="automation">
+            <div>
+              <div class="project-meta">
+                <span>Business Automation</span>
+                <span>Client System</span>
               </div>
-              <div>
-                <strong>Email</strong>
-                <p>rakeshkoppula2113p@gmail.com</p>
-              </div>
+              <h3 class="card-title">Automated Pharmacy Management System</h3>
+              <p class="card-desc">
+                Custom pharmacy operations platform automating barcode billing, batch/expiry monitoring, GST
+                invoicing, and supplier purchase tracking.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20an%20Automated%20Pharmacy%20Management%20System."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want a Pharmacy System &rarr;
             </a>
-            <a href="https://github.com/rakesh774" target="_blank" rel="noreferrer" class="contact-row">
-              <div class="contact-vector-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path
-                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-                  <path d="M9 18c-4.51 2-5-2-7-2" />
-                </svg>
+          </article>
+
+          <article class="card project-card" data-category="automation">
+            <div>
+              <div class="project-meta">
+                <span>Business Automation</span>
+                <span>Client System</span>
               </div>
-              <div>
-                <strong>GitHub</strong>
-                <p>github.com/rakesh774</p>
-              </div>
+              <h3 class="card-title">Automated Gym Management System</h3>
+              <p class="card-desc">
+                Membership and studio operations software handling client onboarding, attendance logs, plan expiry
+                tracking, and automated WhatsApp fee reminders.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20an%20Automated%20Gym%20Management%20System."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want a Gym System &rarr;
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="contact-row">
-              <div class="contact-vector-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                  <rect width="4" height="12" x="2" y="9" />
-                  <circle cx="4" cy="4" r="2" />
-                </svg>
+          </article>
+
+          <article class="card project-card" data-category="bots">
+            <div>
+              <div class="project-meta">
+                <span>Bots &amp; Messaging</span>
+                <span>Automation</span>
               </div>
-              <div>
-                <strong>LinkedIn</strong>
-                <p>linkedin.com/in/rakeshkoppula</p>
-              </div>
+              <h3 class="card-title">WhatsApp Tools &amp; Customer Support Bots</h3>
+              <p class="card-desc">
+                Automated support and lead-routing bots that answer customer FAQs, capture orders, schedule
+                appointments, and sync records to backend databases.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20WhatsApp%20Tool%20or%20Customer%20Support%20Bot."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want a WhatsApp Bot &rarr;
             </a>
-            <div class="contact-row">
-              <div class="contact-vector-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
+          </article>
+
+          <article class="card project-card" data-category="apps">
+            <div>
+              <div class="project-meta">
+                <span>Android Engineering</span>
+                <span>Kotlin / Compose</span>
               </div>
+              <h3 class="card-title">DimpL &amp; HashMusic</h3>
+              <p class="card-desc">
+                Custom Android audio applications built with ExoPlayer streaming, playlist management, friend-blend
+                matching, and Jetpack Compose frame-drop optimization.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20custom%20Android%20Application."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want an Android App &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-category="bots">
+            <div>
+              <div class="project-meta">
+                <span>Applied AI &amp; Web</span>
+                <span>TFLite / MobileNetV2</span>
+              </div>
+              <h3 class="card-title">Smart Crop Doctor &amp; Agri-Direct</h3>
+              <p class="card-desc">
+                Mobile leaf-disease classifier using int8-quantized MobileNetV2 (~80% baseline, 75% reduced footprint)
+                paired with a direct farmer-to-buyer web portal.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20an%20AI%20or%20Web%20Portal%20Solution."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want an AI / Web App &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-category="opensource">
+            <div>
+              <div class="project-meta">
+                <span>Open Source &amp; Hardware</span>
+                <span>GitHub / ESP32</span>
+              </div>
+              <h3 class="card-title">Open Source Tools, ESP32 &amp; CNC</h3>
+              <p class="card-desc">
+                Public utilities, student productivity apps (Dumpa, Dexpenses), ESP32-C3 E-Paper handheld firmware,
+                and a low-cost GRBL A3 CNC pen plotter.
+              </p>
+            </div>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20Custom%20Software%20or%20IoT%20Hardware%20Build."
+              target="_blank" rel="noreferrer" class="card-action-link">
+              I want a Custom Build &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- MEDIA PRODUCTION & YOUTUBE                                              -->
+    <!-- ======================================================================= -->
+    <section class="section" id="media">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 / Visual Studio &amp; YouTube</span>
+            <h2 class="section-title">Photography, Videography, Color Grading &amp; Tutorials</h2>
+            <p class="section-lead">
+              Technical execution paired with visual craft — helping businesses present their products cleanly and
+              helping viewers solve everyday problems simply.
+            </p>
+          </div>
+        </div>
+
+        <div class="media-editorial-grid">
+          <div class="sidepose-frame">
+            <img src="assets/sidepose.jpeg" alt="Rakesh Koppula — Portrait & Color Grading" />
+            <div class="sidepose-gradient-overlay">
+              <span>Visual Direction &amp; Color</span>
+              <strong>Photography, Videography &amp; Film-Grade Finishing</strong>
+            </div>
+          </div>
+
+          <div class="media-cards-stack">
+            <article class="card">
               <div>
-                <strong>Location</strong>
-                <p>Visakhapatnam, Andhra Pradesh, India</p>
+                <span class="card-num">VISUAL PRODUCTION</span>
+                <h3 class="card-title">Photography, Video Editing &amp; Color Grading</h3>
+                <p class="card-desc">
+                  From shooting product and brand visuals to full post-production: clean cuts, sound design, photo
+                  retouching, and calibrated color grading that gives footage a consistent, filmic finish.
+                </p>
               </div>
+              <div class="media-meta-grid">
+                <div class="meta-box">
+                  <strong>Photography &amp; Retouch</strong>
+                  <span>Commercial shoots, portraits &amp; clean color balance</span>
+                </div>
+                <div class="meta-box">
+                  <strong>Video &amp; Color Grading</strong>
+                  <span>LOG-to-Rec.709, custom LUTs, Reels &amp; brand films</span>
+                </div>
+              </div>
+              <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20Photography%2C%20Video%20Editing%20or%20Color%20Grading."
+                target="_blank" rel="noreferrer" class="card-action-link">
+                I want Visual Production &rarr;
+              </a>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="card-num">YOUTUBE EDUCATION</span>
+                <h3 class="card-title">Simple Solutions for Everything</h3>
+                <p class="card-desc">
+                  On YouTube, I publish concise, practical tutorials covering software fixes, automation workflows,
+                  coding concepts, and editing techniques — focused on clear answers without filler.
+                </p>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="https://youtube.com" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                  Visit YouTube Channel
+                </a>
+                <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20Custom%20Video%20Edit%20or%20Tutorial%20Solution."
+                  target="_blank" rel="noreferrer" class="btn btn-secondary btn-sm">
+                  I want a Video / Tutorial
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- PROCESS                                                                 -->
+    <!-- ======================================================================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 / Engagement Process</span>
+            <h2 class="section-title">How Projects Move From Brief to Launch</h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-item">
+            <span class="card-num">STEP 01</span>
+            <h3>Project Brief</h3>
+            <p>Share your requirements, business workflow, or media goals using the inquiry form below.</p>
+          </div>
+          <div class="process-item">
+            <span class="card-num">STEP 02</span>
+            <h3>Scope &amp; Fixed Quote</h3>
+            <p>Within 24 hours, you receive a clear deliverable list, timeline, and fixed project pricing.</p>
+          </div>
+          <div class="process-item">
+            <span class="card-num">STEP 03</span>
+            <h3>Build &amp; Review</h3>
+            <p>Iterative development with regular checkpoints so you can test features or review cuts early.</p>
+          </div>
+          <div class="process-item">
+            <span class="card-num">STEP 04</span>
+            <h3>Handover &amp; Support</h3>
+            <p>Full deployment, source code or master exports, walkthrough documentation, and ongoing support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- TECHNICAL STACK & TOOLS                                                 -->
+    <!-- ======================================================================= -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 / Technical Stack</span>
+            <h2 class="section-title">Tools &amp; Technologies I Work With</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-col">
+            <span class="card-num">SOFTWARE &amp; APPS</span>
+            <h3>Engineering</h3>
+            <ul>
+              <li>Python &amp; C Language</li>
+              <li>Kotlin &amp; Java (Android)</li>
+              <li>Jetpack Compose &amp; ExoPlayer</li>
+              <li>HTML5, CSS3 &amp; JavaScript</li>
+              <li>SQL, SQLite &amp; REST APIs</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <span class="card-num">SYSTEMS &amp; BOTS</span>
+            <h3>Automation</h3>
+            <ul>
+              <li>Pharmacy &amp; Gym Management</li>
+              <li>Automated GST &amp; Invoicing</li>
+              <li>WhatsApp Automation &amp; Bots</li>
+              <li>24/7 Customer Support Flows</li>
+              <li>Webhooks &amp; Sheet/DB Sync</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <span class="card-num">ML &amp; EMBEDDED</span>
+            <h3>AI &amp; Hardware</h3>
+            <ul>
+              <li>TensorFlow Lite (TFLite)</li>
+              <li>MobileNetV2 Classification</li>
+              <li>ESP32-C3 &amp; E-Paper Displays</li>
+              <li>Arduino &amp; GRBL CNC Plotters</li>
+              <li>Open Source GitHub Utilities</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <span class="card-num">STUDIO</span>
+            <h3>Media &amp; Color</h3>
+            <ul>
+              <li>DaVinci Resolve &amp; Premiere</li>
+              <li>LOG-to-Rec.709 Color Grading</li>
+              <li>Custom LUTs &amp; Shot Matching</li>
+              <li>Lightroom Photo Retouching</li>
+              <li>YouTube Tutorial Production</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- FREQUENTLY ASKED QUESTIONS                                              -->
+    <!-- ======================================================================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">06 / FAQ</span>
+            <h2 class="section-title">Common Questions Before Starting</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>How fast can you build an Automated Pharmacy or Gym Management System?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              A standard business automation system (billing, stock/expiry or member plans, reports, and WhatsApp
+              reminders) typically takes 1–2 weeks depending on custom workflows. You receive live previews during
+              development.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do I get full ownership and source code after delivery?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. Once the project is completed and handed over, you own the deployed software, database, and source
+              code—or final high-resolution photo/video masters for media projects.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can you add WhatsApp automation or a customer support bot to my existing business?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. I build standalone WhatsApp tools and custom customer support bots that answer FAQs, collect
+              orders/bookings, send renewal reminders, and log leads directly to your sheet or database.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do photography, video editing, and color grading projects work?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              For local shoots (Visakhapatnam), we plan and capture on-site. For remote editing and color grading, you
+              share your raw/LOG footage via Drive, and I deliver edited cuts, sound design, and color-graded exports.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you offer post-launch support or monthly retainers?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Yes. Every software build includes handover documentation and initial support, and you can opt into a
+              monthly retainer for ongoing feature updates, bot maintenance, or recurring video edits.
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========================================================================= -->
-  <!-- FOOTER -->
-  <!-- ========================================================================= -->
+    <!-- ======================================================================= -->
+    <!-- ENGAGEMENT MODELS & PROJECT INQUIRY                                     -->
+    <!-- ======================================================================= -->
+    <section class="section" id="inquiry">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 / Work Together</span>
+            <h2 class="section-title">Engagement Models &amp; Project Inquiry</h2>
+            <p class="section-lead">
+              Select an engagement model or submit your project brief directly to discuss scope on Email or WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div>
+              <span class="card-num">MODEL 01</span>
+              <h3 class="card-title">Websites &amp; Media Production</h3>
+              <div class="pkg-price">From &#8377;2,000 <span>/ project</span></div>
+              <p class="card-desc">
+                For businesses and creators needing a sharp website, landing page, or edited &amp; color-graded video
+                package.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li>Responsive website or commercial media edit</li>
+              <li>Lead capture &amp; WhatsApp integration</li>
+              <li>5–7 day standard turnaround</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20Websites%20%26%20Media%20Production%20(starting%20at%20%E2%82%B92%2C000)."
+              target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+              I want Website / Media &rarr;
+            </a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">MODEL 02</span>
+              <h3 class="card-title">Custom Business Automation</h3>
+              <div class="pkg-price">From &#8377;4,000 <span>/ system</span></div>
+              <p class="card-desc">
+                Dedicated software built for your operations — pharmacy billing, gym management, inventory, or custom
+                dashboards.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li>Tailored database, billing &amp; reporting</li>
+              <li>Automated WhatsApp alerts &amp; reminders</li>
+              <li>Team onboarding &amp; deployment included</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20a%20Custom%20Business%20Automation%20System%20(starting%20at%20%E2%82%B94%2C000)."
+              target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+              I want Business Automation &rarr;
+            </a>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-num">MODEL 03</span>
+              <h3 class="card-title">Apps, Support Bots &amp; Retainers</h3>
+              <div class="pkg-price">From &#8377;3,000 <span>/ build</span></div>
+              <p class="card-desc">
+                Custom Android apps, 24/7 customer support bots, or ongoing monthly engineering &amp; media support.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li>Android (Kotlin) or automated support bot</li>
+              <li>API, webhook &amp; CRM integrations</li>
+              <li>Clean source code &amp; maintenance options</li>
+            </ul>
+            <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20an%20App%2C%20Support%20Bot%20or%20Retainer%20(starting%20at%20%E2%82%B93%2C000)."
+              target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+              I want an App / Bot &rarr;
+            </a>
+          </article>
+        </div>
+
+        <!-- Formal Project Inquiry Panel -->
+        <div class="inquiry-panel">
+          <div class="inquiry-sidebar">
+            <span class="section-kicker">Direct Deal Desk</span>
+            <h3>Start a Conversation</h3>
+            <p>
+              Fill out the brief to generate a structured project inquiry. You can send it directly via Email, open
+              WhatsApp with your scope pre-filled, or copy it to your clipboard.
+            </p>
+
+            <div class="direct-list">
+              <div class="direct-row">
+                <span>WhatsApp</span>
+                <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20to%20discuss%20a%20project."
+                  target="_blank" rel="noreferrer">+91 99128 84321</a>
+              </div>
+              <div class="direct-row">
+                <span>Email</span>
+                <a href="mailto:rakeshkoppula2113p@gmail.com">rakeshkoppula2113p@gmail.com</a>
+              </div>
+              <div class="direct-row">
+                <span>Website</span>
+                <a href="https://rakesh.is-a.dev" target="_blank" rel="noreferrer">rakesh.is-a.dev</a>
+              </div>
+              <div class="direct-row">
+                <span>GitHub</span>
+                <a href="https://github.com/rakesh774" target="_blank" rel="noreferrer">github.com/rakesh774</a>
+              </div>
+              <div class="direct-row">
+                <span>Instagram</span>
+                <a href="https://instagram.com/rawkesh.exe" target="_blank" rel="noreferrer">@rawkesh.exe</a>
+              </div>
+              <div class="direct-row">
+                <span>Location</span>
+                <strong>Visakhapatnam, India (Remote)</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="inquiry-form" id="inquiryForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" placeholder="Full name" required />
+              </div>
+              <div class="field">
+                <label for="clientCompany">Business / Organization</label>
+                <input type="text" id="clientCompany" placeholder="Company, pharmacy, gym, or brand" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="serviceType">Service Required</label>
+                <select id="serviceType">
+                  <option value="Automated Pharmacy Management System">Automated Pharmacy Management System</option>
+                  <option value="Automated Gym Management System">Automated Gym Management System</option>
+                  <option value="Custom Business Automation / ERP">Custom Business Automation / ERP</option>
+                  <option value="Website / Full-Stack Web App">Website / Full-Stack Web App</option>
+                  <option value="Android / Mobile Application">Android / Mobile Application</option>
+                  <option value="WhatsApp Tool / Customer Support Bot">WhatsApp Tool / Customer Support Bot</option>
+                  <option value="Photography / Video Editing / Color Grading">Photography / Video Editing / Color Grading</option>
+                  <option value="Custom Multi-Service Package">Custom Multi-Service Package</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budgetRange">Estimated Budget (INR)</label>
+                <select id="budgetRange">
+                  <option value="₹2,000 – ₹4,000">₹2,000 – ₹4,000</option>
+                  <option value="₹4,000 – ₹8,000" selected>₹4,000 – ₹8,000</option>
+                  <option value="₹8,000 – ₹15,000">₹8,000 – ₹15,000</option>
+                  <option value="₹15,000+ (Full Custom / Retainer)">₹15,000+ (Full Custom / Retainer)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="projectTimeline">Target Timeline</label>
+              <select id="projectTimeline">
+                <option value="Standard (2–4 weeks)">Standard (2–4 weeks)</option>
+                <option value="Priority (1–2 weeks)">Priority (1–2 weeks)</option>
+                <option value="Flexible / Ongoing Retainer">Flexible / Ongoing Retainer</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="projectBrief">Project Scope &amp; Goals</label>
+              <textarea id="projectBrief"
+                placeholder="Briefly describe what you need built, automated, or produced..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <a href="#" id="sendWhatsappBtn" target="_blank" rel="noreferrer" class="btn btn-primary">Send via WhatsApp</a>
+              <a href="#" id="sendEmailBtn" class="btn btn-secondary">Send via Email</a>
+              <button type="button" id="copyBriefBtn" class="btn btn-secondary">Copy Brief</button>
+            </div>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- FOOTER                                                                  -->
+  <!-- ======================================================================= -->
   <footer class="site-footer">
-    <div class="footer-container">
-      <div class="footer-left">
-        <strong>Rakesh Koppula</strong> &bull; B.Tech AI & Data Science
-        <span class="footer-quote">“I learn by building.”</span>
-      </div>
-      <div class="footer-right">
-        <a href="#hero">Back to Top &uarr;</a>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Rakesh Koppula &bull; <a href="https://rakesh.is-a.dev" target="_blank" rel="noreferrer">rakesh.is-a.dev</a></span>
+      <div class="footer-links">
+        <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="mailto:rakeshkoppula2113p@gmail.com">Email</a>
+        <a href="https://github.com/rakesh774" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/rakeshkoppula" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/rawkesh.exe" target="_blank" rel="noreferrer">@rawkesh.exe</a>
+        <a href="#top">Top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================= -->
-  <!-- COMMAND PALETTE MODAL (Ctrl+K) -->
-  <!-- ========================================================================= -->
-  <div class="cmd-palette-backdrop" id="cmdPaletteBackdrop" aria-hidden="true">
-    <div class="cmd-palette-modal">
-      <div class="cmd-input-wrap">
-        <span class="cmd-prompt-icon">&gt;</span>
-        <input type="text" id="cmdInput" class="cmd-input"
-          placeholder="Type a section or command (e.g. 'dimpl', 'ai', 'esp32', 'skills', 'contact')..."
-          autocomplete="off" />
-        <span class="cmd-kbd">ESC</span>
-      </div>
-      <div class="cmd-results" id="cmdResults"></div>
-    </div>
-  </div>
+  <a href="https://wa.me/919912884321?text=Hi%20Rakesh%2C%20I%20want%20to%20discuss%20a%20project." target="_blank"
+    rel="noreferrer" class="floating-wa" aria-label="Chat on WhatsApp">
+    <span>WhatsApp Deal</span>
+    <span>&rarr;</span>
+  </a>
 
-  <!-- Scripts -->
-  <script src="js/sound.js"></script>
-  <script src="js/character.js"></script>
-  <script src="js/simulators.js"></script>
-  <script src="js/terminal.js"></script>
-  <script src="js/eastereggs.js"></script>
-  <script src="js/scroll-animations.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

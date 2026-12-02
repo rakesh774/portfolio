@@ -97,7 +97,7 @@ class ModalManager {
                 </p>
                 <div class="identity-meta-list">
                   <div class="meta-item"><span class="meta-label">Location</span><span class="meta-val">Visakhapatnam, India</span></div>
-                  <div class="meta-item"><span class="meta-label">Degree</span><span class="meta-val">B.Tech AI & Data Science (2023–2027)</span></div>
+                  <div class="meta-item"><span class="meta-label">Degree</span><span class="meta-val">B.Tech AI & Data Science (2024–2029)</span></div>
                   <div class="meta-item"><span class="meta-label">College</span><span class="meta-val">Vignan's IIT (VIIT, Duvvada)</span></div>
                 </div>
               </div>
